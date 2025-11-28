@@ -102,6 +102,7 @@ my-awesome-app/
 └── STANDUP.md               # Daily standup notes
 ```
 
+Want to see how each directory evolves during the workflow? Jump to the full [Project Structure](Project-Structure) reference.
 ### 🤖 AI Agents
 
 18 specialized agents ready to help:
@@ -203,7 +204,7 @@ This locks the plan and prepares it for task generation.
 Create implementation tasks from your approved plan:
 
 ```
-/tasks
+/plan
 ```
 
 This generates `TASKS.md` with organized, actionable tasks.
@@ -235,7 +236,7 @@ See how you're doing:
 When you finish a task:
 
 ```
-/finished
+/done
 ```
 
 This marks the task complete, auto-commits your changes, and updates progress.
@@ -255,7 +256,7 @@ This marks the task complete, auto-commits your changes, and updates progress.
 2. `/improve` → Brainstorm
 3. `/write` → Generate plans
 4. `/good` → Approve
-5. `/tasks` → Generate tasks
+5. `/plan` → Generate tasks
 6. `/build` → Start coding
 
 See the [Commands Reference](Commands) for all available commands.
@@ -269,7 +270,7 @@ See the [Commands Reference](Commands) for all available commands.
 **A**: You can always:
 - Edit documents directly
 - Use `/change` to modify documents
-- Regenerate tasks with `/tasks`
+- Regenerate tasks with `/plan`
 - Start over by deleting and regenerating
 
 ### Q: How do the AI agents work?
@@ -317,7 +318,7 @@ code .
 /good
 
 # 7. Generate tasks
-/tasks
+/plan
 
 # 8. Start building
 /build
@@ -326,7 +327,7 @@ code .
 /progress
 
 # 10. Complete tasks
-/finished
+/done
 ```
 
 ---

@@ -91,7 +91,7 @@ code .  # or your IDE's command
 
 ---
 
-## Step 3: Understand the Structure
+## Step 3: Understand the Project Structure
 
 ### 3.1 Explore the Directory
 
@@ -112,6 +112,8 @@ my-first-app/
 ├── src/                # Your source code
 ├── README.md           # Project documentation
 └── STANDUP.md          # Daily standup notes
+
+Need the full breakdown of every folder? See the dedicated [Project Structure](Project-Structure) reference.
 ```
 
 ### 3.2 Key Files
@@ -271,14 +273,14 @@ When you're satisfied with the planning documents:
 
 ---
 
-## Step 9: Generate Tasks (`/tasks`)
+## Step 9: Generate Tasks (`/plan`)
 
-### 9.1 Use the `/tasks` Command
+### 9.1 Use the `/plan` Command
 
 Type:
 
 ```
-/tasks
+/plan
 ```
 
 ### 9.2 What Gets Generated
@@ -328,7 +330,7 @@ Follow the agent's guidance to implement the task:
 
 ---
 
-## Step 11: Complete Your First Task (`/finished`)
+## Step 11: Complete Your First Task (`/done`)
 
 ### 11.1 Use the `/finished` Command
 
@@ -391,7 +393,7 @@ Continue building and completing tasks:
 2. `/improve` - Brainstorm
 3. `/write` - Generate plans
 4. `/good` - Approve
-5. `/tasks` - Generate tasks
+5. `/plan` - Generate tasks
 6. `/build` - Start coding
 
 ### Pitfall 2: Not Reviewing Documents
@@ -420,7 +422,7 @@ Continue building and completing tasks:
 1. Review documents
 2. Use `/change` if needed
 3. Use `/good` to approve
-4. Then use `/tasks` and `/build`
+4. Then use `/plan` and `/build`
 
 ### Pitfall 5: Not Tracking Progress
 
