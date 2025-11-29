@@ -1,176 +1,106 @@
-# Welcome to DoPlan CLI Documentation
+# Welcome to DoPlan CLI Wiki
 
-Welcome to the **DoPlan CLI** wiki! This is your comprehensive guide to using DoPlan CLI - the zero-install AI Project Director that helps you bootstrap production-ready projects with a complete hierarchical AI agency system in seconds.
+> **📍 New Wiki Location**: The complete DoPlan CLI wiki has been reorganized into a hierarchical structure. For the full documentation, please visit the [wiki directory in the repository](https://github.com/DoPlan-dev/CLI/tree/main/wiki).
 
-## 🚀 What is DoPlan CLI?
+## 📚 Complete Wiki Documentation
 
-**DoPlan CLI** is a revolutionary command-line tool that transforms how you start new projects. Instead of spending hours setting up project structure, configuring IDEs, writing boilerplate, and setting up CI/CD, DoPlan generates a **complete, production-ready project** with a full **hierarchical AI agency system** in under 5 seconds.
+The comprehensive DoPlan CLI documentation is now organized in the repository's `wiki/` directory with 9 main sections:
 
-### Key Features
+### 🚀 [01. Getting Started](https://github.com/DoPlan-dev/CLI/tree/main/wiki/01-Getting-Started)
+- [Welcome to DoPlan](https://github.com/DoPlan-dev/CLI/blob/main/wiki/01-Getting-Started/01-Welcome-to-DoPlan.md)
+- [Installation Guide](https://github.com/DoPlan-dev/CLI/blob/main/wiki/01-Getting-Started/02-Installation.md)
+- [First Project Tutorial](https://github.com/DoPlan-dev/CLI/blob/main/wiki/01-Getting-Started/03-First-Project.md)
+- [Quick Tour](https://github.com/DoPlan-dev/CLI/blob/main/wiki/01-Getting-Started/04-Quick-Tour.md)
 
-- ⚡ **Zero-Install**: Run with `npx` - no global installation needed
-- 🤖 **18 AI Agents**: Complete hierarchical agency (Product Manager, Engineers, Designers, QA, etc.)
-- 📚 **1000+ Rules Library**: Embedded best practices for all major tech stacks
-- 🎨 **Interactive TUI**: Beautiful terminal interface built with Bubbletea
-- 🔌 **IDE-Agnostic**: Supports 6 AI-powered IDEs (Cursor, Claude Code, Antigravity, Windsurf, Cline, OpenCode)
-- 🚀 **Complete Automation**: Project structure, agents, commands, rules, CI/CD, and boilerplate
-- 📦 **Offline-First**: Works completely offline after first run
-- 🔓 **Transparent**: All AI logic lives in markdown files - see and modify everything
+### 🎯 [02. Commands](https://github.com/DoPlan-dev/CLI/tree/main/wiki/02-Commands)
+- [Command Overview](https://github.com/DoPlan-dev/CLI/blob/main/wiki/02-Commands/01-Command-Overview.md)
+- [Workflow Commands](https://github.com/DoPlan-dev/CLI/blob/main/wiki/02-Commands/02-Workflow-Commands.md)
+- [System Commands](https://github.com/DoPlan-dev/CLI/blob/main/wiki/02-Commands/03-System-Commands.md)
+- [Command Reference](https://github.com/DoPlan-dev/CLI/blob/main/wiki/02-Commands/04-Command-Reference.md)
 
-### 🔔 Latest Updates
+### 🎮 [03. Engagement System](https://github.com/DoPlan-dev/CLI/tree/main/wiki/03-Engagement-System)
+- [Overview](https://github.com/DoPlan-dev/CLI/blob/main/wiki/03-Engagement-System/01-Overview.md)
+- [Achievements (200+)](https://github.com/DoPlan-dev/CLI/blob/main/wiki/03-Engagement-System/02-Achievements.md)
+- [Challenges (30+)](https://github.com/DoPlan-dev/CLI/blob/main/wiki/03-Engagement-System/03-Challenges.md)
+- [Score System](https://github.com/DoPlan-dev/CLI/blob/main/wiki/03-Engagement-System/04-Score-System.md)
+- [Reward System](https://github.com/DoPlan-dev/CLI/blob/main/wiki/03-Engagement-System/05-Reward-System.md)
+- [Engagement Dashboard](https://github.com/DoPlan-dev/CLI/blob/main/wiki/03-Engagement-System/06-Engagement-Dashboard.md)
 
-- **Command Workflow Refresh**: README, [Commands](Commands), and [Workflow](Workflow) now show the Capture & Align → Roadmap → Build Loop → Operate stages so you can follow the entire sequence without thinking about nested options.
-- **Command Catalog**: The [Commands](Commands) page and README table list every slash command with phase + unlocks.
-- **New Deep Dives**: [Hello Tutorial](Hello-Tutorial) covers the optional onboarding flow and [Meeting Command](Meeting-Command) explains the adaptive discovery interview.
-- **Docs Sync**: `Docs/foundation/the-guide.md`, wiki, and CHANGELOG now stay in lockstep with the CLI via `/github info` and `/report`.
+### 🧠 [04. Memory and Brain](https://github.com/DoPlan-dev/CLI/tree/main/wiki/04-Memory-and-Brain)
+- [Overview](https://github.com/DoPlan-dev/CLI/blob/main/wiki/04-Memory-and-Brain/01-Overview.md)
+- [Memory Card](https://github.com/DoPlan-dev/CLI/blob/main/wiki/04-Memory-and-Brain/02-Memory-Card.md)
+- [Brain System](https://github.com/DoPlan-dev/CLI/blob/main/wiki/04-Memory-and-Brain/03-Brain-System.md)
+- [Personalization](https://github.com/DoPlan-dev/CLI/blob/main/wiki/04-Memory-and-Brain/04-Personalization.md)
+- [Relationship Building](https://github.com/DoPlan-dev/CLI/blob/main/wiki/04-Memory-and-Brain/05-Relationship-Building.md)
 
----
+### 🔄 [05. Workflow](https://github.com/DoPlan-dev/CLI/tree/main/wiki/05-Workflow)
+- [Complete Workflow](https://github.com/DoPlan-dev/CLI/blob/main/wiki/05-Workflow/01-Complete-Workflow.md)
+- [Phase-by-Phase Guide](https://github.com/DoPlan-dev/CLI/blob/main/wiki/05-Workflow/02-Phase-by-Phase.md)
+- [Best Practices](https://github.com/DoPlan-dev/CLI/blob/main/wiki/05-Workflow/03-Best-Practices.md)
+- [Common Patterns](https://github.com/DoPlan-dev/CLI/blob/main/wiki/05-Workflow/04-Common-Patterns.md)
 
-## 📚 Documentation Navigation
+### ⚡ [06. Features](https://github.com/DoPlan-dev/CLI/tree/main/wiki/06-Features)
+- [Time Tracking](https://github.com/DoPlan-dev/CLI/blob/main/wiki/06-Features/01-Time-Tracking.md)
+- [State Management](https://github.com/DoPlan-dev/CLI/blob/main/wiki/06-Features/02-State-Management.md)
+- [Git Automation](https://github.com/DoPlan-dev/CLI/blob/main/wiki/06-Features/03-Git-Automation.md)
+- [Learning Support](https://github.com/DoPlan-dev/CLI/blob/main/wiki/06-Features/04-Learning-Support.md)
+- [Personalization](https://github.com/DoPlan-dev/CLI/blob/main/wiki/06-Features/05-Personalization.md)
 
-### 🚀 Getting Started
+### 🎓 [07. Learning & Education](https://github.com/DoPlan-dev/CLI/tree/main/wiki/07-Learning-Education)
+- [For Beginners](https://github.com/DoPlan-dev/CLI/blob/main/wiki/07-Learning-Education/01-For-Beginners.md)
+- [For Intermediate](https://github.com/DoPlan-dev/CLI/blob/main/wiki/07-Learning-Education/02-For-Intermediate.md)
+- [For Advanced](https://github.com/DoPlan-dev/CLI/blob/main/wiki/07-Learning-Education/03-For-Advanced.md)
+- [Learning Goals](https://github.com/DoPlan-dev/CLI/blob/main/wiki/07-Learning-Education/04-Learning-Goals.md)
+- [Tech Exploration](https://github.com/DoPlan-dev/CLI/blob/main/wiki/07-Learning-Education/05-Tech-Exploration.md)
 
-New to DoPlan CLI? Start here:
+### 🛠️ [08. Advanced Topics](https://github.com/DoPlan-dev/CLI/tree/main/wiki/08-Advanced)
+- [System Control](https://github.com/DoPlan-dev/CLI/blob/main/wiki/08-Advanced/01-System-Control.md)
+- [Customization](https://github.com/DoPlan-dev/CLI/blob/main/wiki/08-Advanced/02-Customization.md)
+- [Integration](https://github.com/DoPlan-dev/CLI/blob/main/wiki/08-Advanced/03-Integration.md)
+- [Troubleshooting](https://github.com/DoPlan-dev/CLI/blob/main/wiki/08-Advanced/04-Troubleshooting.md)
+- [Contributing](https://github.com/DoPlan-dev/CLI/blob/main/wiki/08-Advanced/05-Contributing.md)
 
-- **[Installation](Installation)** - Install DoPlan CLI on your platform
-- **[Quick Start](Quick-Start)** - Get up and running in 5 minutes
-- **[First Project Tutorial](First-Project-Tutorial)** - Complete step-by-step guide
-- **[Hello Tutorial](Hello-Tutorial)** - Optional `/hello` walkthrough before you run `/tell`
-
-### 📖 Core Documentation
-
-Essential guides for using DoPlan CLI:
-
-- **[Commands](Commands)** - Complete command reference
-- **[Workflow](Workflow)** - Development workflow guide
-- **[Agents](Agents)** - Understanding the AI agent system
-- **[Rules Library](Rules)** - Using and customizing rules
-- **[Meeting Command](Meeting-Command)** - Adaptive discovery session details
-
-### 🎓 Advanced Topics
-
-Take your DoPlan CLI usage to the next level:
-
-- **[Development](Development)** - Development setup and advanced patterns
-- **[Configuration](Configuration)** - Customizing agents, commands, and rules
-- **[Troubleshooting](Troubleshooting)** - Advanced troubleshooting and solutions
-
-### 🔧 Technical Reference
-
-Detailed technical documentation:
-
-- **[Project Structure](Project-Structure)** - Generated project layout
-- **[Configuration](Configuration)** - Configuration files and settings
-- **[API Reference](API-Reference)** - API documentation
-
-### 🐛 Help & Support
-
-Need help? Check these resources:
-
-- **[FAQ](FAQ)** - Frequently asked questions
-- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
-
-### 🤝 Contributing
-
-Want to contribute to DoPlan CLI?
-
-- **[Contributing](Contributing)** - How to contribute
-- **[Development](Development)** - Development setup and guidelines
-- **[Code of Conduct](Code-of-Conduct)** - Community guidelines
-
-### 📚 Additional Resources
-
-- **[Examples](Examples)** - Example projects and use cases
-- **[Migration Guide](Migration-Guide)** - Upgrading and migrating
-- **[Release Notes](Release-Notes)** - Version history and changelog
+### 📖 [09. Reference](https://github.com/DoPlan-dev/CLI/tree/main/wiki/09-Reference)
+- [Command Quick Reference](https://github.com/DoPlan-dev/CLI/blob/main/wiki/09-Reference/01-Command-Quick-Reference.md)
+- [File Structure](https://github.com/DoPlan-dev/CLI/blob/main/wiki/09-Reference/02-File-Structure.md)
+- [State Management](https://github.com/DoPlan-dev/CLI/blob/main/wiki/09-Reference/03-State-Management.md)
+- [Time Tracker Format](https://github.com/DoPlan-dev/CLI/blob/main/wiki/09-Reference/04-Time-Tracker-Format.md)
+- [Memory Card Schema](https://github.com/DoPlan-dev/CLI/blob/main/wiki/09-Reference/05-Memory-Card-Schema.md)
 
 ---
 
-## 🎯 Quick Links
+## 🚀 Quick Links
 
-### Essential Pages
-
-| Page | Description |
-|------|-------------|
-| [Installation](Installation) | Get DoPlan CLI installed on your system |
-| [Quick Start](Quick-Start) | Create your first project in 5 minutes |
-| [Commands](Commands) | Learn all available commands |
-| [FAQ](FAQ) | Find answers to common questions |
-
-### Popular Guides
-
-| Page | Description |
-|------|-------------|
-| [Workflow](Workflow) | Complete development workflow |
-| [Agents](Agents) | Understanding the 18 AI agents |
-| [Rules Library](Rules) | Using the rules library |
-| [Configuration](Configuration) | Configuration and setup |
+- **[Complete Wiki Index](https://github.com/DoPlan-dev/CLI/blob/main/wiki/INDEX.md)** - Navigate all 52 wiki files
+- **[Wiki README](https://github.com/DoPlan-dev/CLI/blob/main/wiki/README.md)** - Full wiki structure overview
+- **[Getting Started](https://github.com/DoPlan-dev/CLI/tree/main/wiki/01-Getting-Started)** - Start here if you're new
 
 ---
 
-## 🏁 Getting Started
+## 📝 Wiki Status
 
-Ready to start? Follow these steps:
+✅ **Complete** - 9 sections, 52 files, comprehensive coverage
 
-1. **[Install DoPlan CLI](Installation)** on your platform
-2. **[Run the Quick Start](Quick-Start)** to create your first project
-3. **[Learn the Commands](Commands)** to understand how to use DoPlan CLI
-4. **[Follow the Workflow](Workflow)** to build your project
+The wiki has been completely rebuilt from scratch to reflect the current state of DoPlan CLI. All content is new, comprehensive, and accurately represents DoPlan's powerful features.
 
 ---
 
-## 💡 Overview of DoPlan CLI
+## 💡 Why the New Structure?
 
-DoPlan CLI generates complete project structures with:
+The new hierarchical wiki structure in the repository provides:
+- Better organization with numbered sections
+- Easier navigation and discovery
+- Complete coverage of all features
+- Always up-to-date with the latest codebase
 
-### Project Structure
-- Complete directory structure
-- Configuration files
-- IDE-specific setup
-- GitHub workflows (CI/CD)
-- Source code boilerplate
-
-### AI Agency System
-- **18 Specialized Agents**: Each with specific roles and responsibilities
-- **Hierarchical Organization**: Agents work together in a structured hierarchy
-- **Transparent Logic**: All agent definitions in markdown files
-
-### Commands
-- **Core Commands**: `/tell`, `/improve`, `/write`, `/build`, etc.
-- **Team Commands**: `/team`, `/load`
-- **Specialized Commands**: `/ship`, `/safe`, `/cheap`
-
-### Rules Library
-- **15 Categories**: Core workflow, languages, frameworks, databases, etc.
-- **1000+ Rules**: Best practices for all major tech stacks
-- **Customizable**: Easy to extend and customize
+**View the complete wiki**: [https://github.com/DoPlan-dev/CLI/tree/main/wiki](https://github.com/DoPlan-dev/CLI/tree/main/wiki)
 
 ---
 
-## 🌟 Perfect For
+## 📚 Legacy Flat Files
 
-- **Solo Developers** who want to focus on building, not configuration
-- **Small Teams** looking to standardize their development workflow
-- **Professionals** who need production-ready project structures from day one
-- **Anyone** who wants to leverage AI agents for faster development
+The flat wiki files you see here (Installation, Commands, FAQ, etc.) are maintained for backward compatibility. For the most up-to-date and comprehensive documentation, visit the [hierarchical wiki in the repository](https://github.com/DoPlan-dev/CLI/tree/main/wiki).
 
 ---
 
-## 📞 Need Help?
-
-- Check the **[FAQ](FAQ)** for common questions
-- Review the **[Troubleshooting](Troubleshooting)** guide for issues
-- Open an issue on [GitHub](https://github.com/DoPlan-dev/CLI/issues)
-- Read the [main README](https://github.com/DoPlan-dev/CLI/blob/main/README.md)
-
----
-
-## 🔄 Wiki Maintenance
-
-This wiki is actively maintained and updated. If you find any issues or have suggestions for improvement, please [open an issue](https://github.com/DoPlan-dev/CLI/issues) or [contribute](Contributing) to the documentation.
-
----
-
-**Last Updated**: 2025  
-**Maintained By**: Documentation Team
-
+**Welcome to DoPlan - where development meets engagement, learning, and fun! 🚀**
